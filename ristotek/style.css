@@ -47,3 +47,5 @@ footer .legal{display:block;font-size:.85rem;color:#999;border-top:1px solid #3a
 .cta-bar .btn{flex:1;text-align:center;margin:0}
 @media(max-width:860px){.hero .wrap,.two{grid-template-columns:1fr}.hero .wrap.icons{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.ico:nth-child(4){border-left:0}nav{gap:12px}nav a{font-size:.88rem}.logo img{height:46px}}
 @media(min-width:900px){.cta-bar{display:none}body{padding-bottom:0}}
+.cols{columns:2;column-gap:36px}.cols li{break-inside:avoid}.cols a{color:var(--ink)}.cols a:hover{color:var(--red)}
+@media(max-width:860px){.cols{columns:1}}
